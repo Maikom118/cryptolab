@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.env
+venv/
+env/
+
+# Arquivos do projeto (Senhas, Cofres gerados e Docs Temporários)
+*.enc
+*_Aberto.txt
+Cofre_*/
+*.key
+
+# PDFs gerados dinamicamente
+*.pdf
